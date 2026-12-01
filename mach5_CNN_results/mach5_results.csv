@@ -1,0 +1,8 @@
+method,clusters,noise,ARI,NMI,Silhouette
+Baseline K-Means (CNN14),10,0,0.4209,0.5498,0.2251
+5a: Whitened K-Means,10,0,0.4282,0.5229,0.0916
+5a: Whitened Agglomerative,10,0,0.2303,0.4329,0.0535
+5a: Whitened HDBSCAN (mcs=15),46,6209,0.4702,0.6527,0.4898
+5b: Standard UMAP (fallback) K-Means,10,0,0.2999,0.4239,0.4433
+"5c: HDBSCAN best (mcs=50,ms=20)",12,6267,0.6365,0.7043,0.3606
+5d: Ensemble K-Means (co-assoc),10,0,0.3735,0.5271,0.1069

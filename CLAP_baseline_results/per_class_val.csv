@@ -1,0 +1,11 @@
+class,total_val,noise_pct,recall,precision
+air_conditioner,192,0.0,0.125,0.8571
+car_horn,75,0.0,0.7733,0.8056
+children_playing,216,0.0,0.7639,0.9429
+dog_bark,202,0.0,0.7079,0.9795
+drilling,188,0.0,0.1862,1.0
+engine_idling,196,0.0,0.2041,0.9302
+gun_shot,74,0.0,0.9865,0.9012
+jackhammer,222,0.0,0.2207,0.8596
+siren,176,0.0,0.267,0.9792
+street_music,206,0.0,0.3155,0.9286

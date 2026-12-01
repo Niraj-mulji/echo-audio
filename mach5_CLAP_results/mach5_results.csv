@@ -1,0 +1,8 @@
+method,clusters,noise,ARI,NMI,Silhouette
+Baseline K-Means (CLAP),10,0,0.6082,0.6728,0.1828
+5a: Whitened K-Means,10,0,0.5479,0.6594,0.078
+5a: Whitened Agglomerative,10,0,0.392,0.632,0.0566
+5a: Whitened HDBSCAN (mcs=15),59,5883,0.6236,0.7616,0.3764
+5b: Standard UMAP (fallback) K-Means,10,0,0.5244,0.6033,0.491
+"5c: HDBSCAN best (mcs=50,ms=20)",12,6135,0.8829,0.9098,0.2628
+5d: Ensemble K-Means (co-assoc),10,0,0.6074,0.7302,0.0818

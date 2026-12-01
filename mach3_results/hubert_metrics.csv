@@ -1,0 +1,6 @@
+method,clusters,noise,ARI,NMI,Silhouette
+K-Means,10,0,0.1479,0.2588,0.1615
+Agglomerative (Ward),10,0,0.1431,0.2627,0.1248
+GMM (full cov),10,0,0.1812,0.2932,0.1335
+DBSCAN,1,8704,0.0,0.0,0.0
+HDBSCAN,14,3149,0.0122,0.1329,-0.0202

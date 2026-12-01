@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  urbansound-training:
+    build: .
+    image: urbansound-trainer:latest
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - TF_FORCE_GPU_ALLOW_GROWTH=true
+    volumes:
+      # Mount directories to persist data
+      - ./UrbanSound8K:/workspace/UrbanSound8K:ro  # Read-only dataset
+      - ./checkpoints:/workspace/checkpoints        # Save models
+      - ./logs:/workspace/logs                      # Save logs
+      - ./models:/workspace/models                  # Save final models
+      - ./deployment_package:/workspace/deployment_package  # Deployment
+    shm_size: '8gb'  # Shared memory for data loading
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

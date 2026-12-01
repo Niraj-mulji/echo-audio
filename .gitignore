@@ -1,0 +1,42 @@
+# ── Secrets & credentials ────────────────────────────────────────────────────
+*.pem
+*.key
+id_rsa*
+.env
+.env.*
+
+# ── Documents & papers (reports and third-party PDFs stay local) ─────────────
+*.pdf
+*.docx
+
+# ── Datasets (download separately — see README) ──────────────────────────────
+UrbanSound8K/
+esc50/audio/
+mel_spectrograms/
+*.wav
+*.mp3
+*.flac
+*_results/cluster_assignments/
+echo_unlabelled_audio_results/
+
+# ── Model weights & large arrays (publish via GitHub Releases) ───────────────
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+checkpoints/
+models/
+deployment_package/
+
+# ── Python / Jupyter / OS clutter ────────────────────────────────────────────
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+* - Copy.*
+
+# ── Local editor / tool settings ─────────────────────────────────────────────
+.vscode/
+.claude/settings.local.json

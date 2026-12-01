@@ -1,0 +1,11 @@
+class,correct,total,accuracy
+air_conditioner,497,1000,0.497
+car_horn,401,429,0.9347319347319347
+children_playing,927,1000,0.927
+dog_bark,894,1000,0.894
+drilling,830,1000,0.83
+engine_idling,769,1000,0.769
+gun_shot,372,374,0.9946524064171123
+jackhammer,723,1000,0.723
+siren,783,929,0.8428417653390743
+street_music,917,1000,0.917
